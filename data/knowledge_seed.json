@@ -1,0 +1,106 @@
+{
+  "topics": [
+    {
+      "name": "Movimiento",
+      "description": "Conceptos de desplazamiento, velocidad, aceleracion y MRU/MRUV."
+    },
+    {
+      "name": "Dinamica",
+      "description": "Leyes de Newton, fuerza, masa, peso, rozamiento y equilibrio."
+    },
+    {
+      "name": "Energia",
+      "description": "Trabajo, energia cinetica, energia potencial y conservacion."
+    },
+    {
+      "name": "Electricidad",
+      "description": "Carga electrica, corriente, voltaje, resistencia y ley de Ohm."
+    },
+    {
+      "name": "Ondas",
+      "description": "Frecuencia, periodo, longitud de onda, sonido y propagacion."
+    }
+  ],
+  "items": [
+    {
+      "topic": "Movimiento",
+      "question": "Que es el movimiento rectilineo uniforme",
+      "answer": "El movimiento rectilineo uniforme ocurre cuando un cuerpo se desplaza en linea recta con velocidad constante. Eso significa que recorre distancias iguales en tiempos iguales y su aceleracion es cero.",
+      "formula": "v = d / t",
+      "example": "Si un estudiante camina 20 metros en 10 segundos con velocidad constante, su velocidad es 2 m/s.",
+      "keywords": "MRU movimiento rectilineo uniforme velocidad distancia tiempo"
+    },
+    {
+      "topic": "Movimiento",
+      "question": "Que es el movimiento rectilineo uniformemente variado",
+      "answer": "El MRUV es un movimiento en linea recta donde la velocidad cambia de forma uniforme porque existe una aceleracion constante.",
+      "formula": "v_f = v_i + a t",
+      "example": "Si una bicicleta parte del reposo y acelera a 2 m/s2 durante 5 s, su velocidad final sera 10 m/s.",
+      "keywords": "MRUV aceleracion velocidad inicial final tiempo"
+    },
+    {
+      "topic": "Dinamica",
+      "question": "Que dice la segunda ley de Newton",
+      "answer": "La segunda ley de Newton establece que la fuerza neta aplicada sobre un cuerpo produce una aceleracion proporcional a dicha fuerza e inversamente proporcional a la masa.",
+      "formula": "F = m a",
+      "example": "Si una fuerza de 20 N actua sobre una masa de 4 kg, la aceleracion es 5 m/s2.",
+      "keywords": "Newton segunda ley fuerza masa aceleracion dinamica"
+    },
+    {
+      "topic": "Dinamica",
+      "question": "Cual es la diferencia entre masa y peso",
+      "answer": "La masa es la cantidad de materia de un cuerpo y se mide en kilogramos. El peso es la fuerza con la que la gravedad atrae ese cuerpo y se mide en newtons.",
+      "formula": "P = m g",
+      "example": "Una persona de 60 kg tiene un peso aproximado de 588 N en la Tierra si g = 9.8 m/s2.",
+      "keywords": "masa peso gravedad newton kilogramo"
+    },
+    {
+      "topic": "Energia",
+      "question": "Que es el trabajo mecanico",
+      "answer": "El trabajo mecanico aparece cuando una fuerza provoca desplazamiento en un cuerpo. Si no hay desplazamiento, no hay trabajo mecanico aunque exista fuerza.",
+      "formula": "W = F d cos(theta)",
+      "example": "Empujar una caja con 50 N durante 3 m en la misma direccion produce 150 J de trabajo.",
+      "keywords": "trabajo mecanico fuerza desplazamiento joule energia"
+    },
+    {
+      "topic": "Energia",
+      "question": "Que es la energia cinetica",
+      "answer": "La energia cinetica es la energia que posee un cuerpo debido a su movimiento. Depende de la masa y del cuadrado de la velocidad.",
+      "formula": "E_c = 1/2 m v^2",
+      "example": "Un objeto de 2 kg que se mueve a 3 m/s tiene 9 J de energia cinetica.",
+      "keywords": "energia cinetica movimiento masa velocidad"
+    },
+    {
+      "topic": "Electricidad",
+      "question": "Que establece la ley de Ohm",
+      "answer": "La ley de Ohm indica que la corriente que circula por un conductor es directamente proporcional al voltaje e inversamente proporcional a la resistencia.",
+      "formula": "V = I R",
+      "example": "Si una resistencia de 4 ohmios recibe 12 V, la corriente es 3 A.",
+      "keywords": "Ohm voltaje corriente resistencia electricidad"
+    },
+    {
+      "topic": "Electricidad",
+      "question": "Que es la corriente electrica",
+      "answer": "La corriente electrica es el flujo ordenado de cargas electricas a traves de un conductor. Se mide en amperios.",
+      "formula": "I = Q / t",
+      "example": "Si pasan 10 coulombs en 2 segundos, la corriente es 5 A.",
+      "keywords": "corriente electrica carga conductor amperio"
+    },
+    {
+      "topic": "Ondas",
+      "question": "Que relacion hay entre frecuencia y periodo",
+      "answer": "La frecuencia indica cuantas oscilaciones ocurren por segundo, mientras que el periodo es el tiempo que tarda una oscilacion completa. Son magnitudes inversas.",
+      "formula": "f = 1 / T",
+      "example": "Si el periodo de una onda es 0.5 s, su frecuencia es 2 Hz.",
+      "keywords": "frecuencia periodo onda hertz oscilacion"
+    },
+    {
+      "topic": "Ondas",
+      "question": "Como se calcula la velocidad de una onda",
+      "answer": "La velocidad de una onda se obtiene multiplicando su frecuencia por su longitud de onda.",
+      "formula": "v = lambda f",
+      "example": "Una onda con longitud de 2 m y frecuencia de 5 Hz viaja a 10 m/s.",
+      "keywords": "onda velocidad frecuencia longitud lambda"
+    }
+  ]
+}

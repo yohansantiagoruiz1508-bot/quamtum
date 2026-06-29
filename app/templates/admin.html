@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agregar tema | Quantum</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  </head>
+  <body>
+    <div class="app-shell admin-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark vector-mark">↗</div>
+          <div>
+            <strong>Quantum</strong>
+            <span>Base de conocimiento de física</span>
+          </div>
+        </div>
+        <a class="primary-action" href="/admin">+ Agregar tema</a>
+        <a class="side-link as-link" href="/">Volver al chat</a>
+        <button class="side-link" id="logoutButton">Cerrar sesión</button>
+        <div class="account-box">
+          <div class="avatar">U</div>
+          <div>
+            <strong id="accountName">Cuenta registrada</strong>
+            <span>Acceso permitido</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="admin-main">
+        <header class="admin-header">
+          <div>
+            <p class="eyebrow">Panel de conocimiento</p>
+            <h1>Agregar tema</h1>
+            <p>Administra y amplía la base de conocimiento de física.</p>
+          </div>
+        </header>
+
+        <div class="access-card">Acceso permitido: cuenta registrada</div>
+
+        <form class="knowledge-form" id="knowledgeForm">
+          <label>
+            <span>Tema</span>
+            <input name="topic" placeholder="Ej. Energía cinética" required>
+          </label>
+          <label>
+            <span>Pregunta</span>
+            <textarea name="question" rows="3" maxlength="500" placeholder="Escribe la pregunta de física de forma clara y completa." required></textarea>
+          </label>
+          <label>
+            <span>Respuesta</span>
+            <textarea name="answer" rows="5" maxlength="3000" placeholder="Desarrolla la respuesta completa y correcta." required></textarea>
+          </label>
+          <label>
+            <span>Fórmula</span>
+            <input name="formula" placeholder="Ej. Ec = 1/2 m v^2">
+          </label>
+          <label>
+            <span>Ejemplo</span>
+            <textarea name="example" rows="4" maxlength="2000" placeholder="Incluye un ejemplo numérico paso a paso."></textarea>
+          </label>
+          <label>
+            <span>Palabras clave</span>
+            <input name="keywords" placeholder="energía, cinética, movimiento, velocidad, masa">
+          </label>
+          <div class="form-actions">
+            <a class="ghost-button as-link" href="/">Cancelar</a>
+            <button class="send-button" type="submit">Guardar tema</button>
+          </div>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </main>
+
+      <aside class="inspector">
+        <section class="panel-card">
+          <div class="section-title">Guía de contenido</div>
+          <ul class="guide-list">
+            <li>Sé claro y preciso.</li>
+            <li>Usa fórmulas correctas.</li>
+            <li>Incluye ejemplos numéricos.</li>
+            <li>Agrega palabras clave.</li>
+          </ul>
+        </section>
+        <section class="panel-card">
+          <div class="section-title">Últimos temas agregados</div>
+          <div class="knowledge-list" id="knowledgeRows"></div>
+        </section>
+      </aside>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+  </body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quantum | Base de conocimiento de física</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark vector-mark">↗</div>
+          <div>
+            <strong>Quantum</strong>
+            <span>Base de conocimiento de física</span>
+          </div>
+        </div>
+
+        <a class="primary-action" id="addTopicLink" href="/login">+ Agregar tema</a>
+
+        <section class="sidebar-section">
+          <div class="section-title">Temas</div>
+          <div class="topic-list" id="topicList"></div>
+        </section>
+
+        <section class="sidebar-section lower-menu">
+          <button class="side-link" id="historyButton">Historial</button>
+          <button class="side-link" id="clearHistoryButton">Borrar historial</button>
+        </section>
+
+        <button class="account-box" id="accountBox" type="button">
+          <div class="avatar">U</div>
+          <div>
+            <strong id="accountName">Invitado</strong>
+            <span id="accountAction">Iniciar sesión</span>
+          </div>
+        </button>
+      </aside>
+
+      <main class="chat-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Sistema vectorial de aprendizaje</p>
+            <h1>Pregunta sobre física</h1>
+          </div>
+          <button class="ghost-button" id="newChatButton">Borrar chat</button>
+        </header>
+
+        <section class="welcome-card" id="welcomeCard">
+          <h2>¿Qué tema necesitas repasar?</h2>
+          <p>
+            El sistema responde únicamente consultas de física: conceptos, fórmulas,
+            ejercicios, unidades y resolución paso a paso.
+          </p>
+          <div class="prompt-grid">
+            <button data-prompt="Resuelve un ejercicio de energía cinética con masa 1200 kg y velocidad 20 m/s">Energía cinética</button>
+            <button data-prompt="Explícame la segunda ley de Newton con un ejemplo">Segunda ley de Newton</button>
+            <button data-prompt="Cómo se aplica la ley de Ohm en un circuito">Ley de Ohm</button>
+            <button data-prompt="Diferencia entre masa y peso en física">Masa y peso</button>
+          </div>
+        </section>
+
+        <section class="messages" id="messages" aria-live="polite"></section>
+
+        <form class="composer" id="chatForm">
+          <button class="icon-button" type="button" id="voiceButton" title="Dictar pregunta">🎙</button>
+          <label class="icon-button file-button" title="Adjuntar archivo">
+            📎
+            <input id="fileInput" name="files" type="file" multiple accept="image/*,.txt,.csv,.md,.pdf">
+          </label>
+          <textarea id="messageInput" rows="1" placeholder="Escribe tu pregunta sobre física..."></textarea>
+          <button class="send-button" type="submit">Enviar</button>
+        </form>
+        <div class="attachment-strip" id="attachmentStrip"></div>
+      </main>
+
+      <aside class="inspector">
+        <section class="panel-card" id="historyPanel">
+          <div class="section-title">Historial</div>
+          <div class="history-list" id="historyList"></div>
+        </section>
+
+        <section class="panel-card" id="favoritesPanel">
+          <div class="panel-title-row">
+            <div class="section-title">Favoritos</div>
+            <button class="mini-button" id="clearFavoritesButton" type="button">Limpiar</button>
+          </div>
+          <div class="favorites-list" id="favoritesList"></div>
+        </section>
+
+        <section class="panel-card">
+          <div class="section-title">Ejemplos relacionados</div>
+          <div class="examples-list" id="examplesList">
+            <p class="muted">Los ejemplos aparecerán cuando hagas una consulta.</p>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <div class="modal-backdrop" id="accountModal" hidden>
+      <section class="account-modal">
+        <button class="modal-close" id="closeAccountModal" type="button">×</button>
+        <div class="avatar large">U</div>
+        <h2 id="profileName">Invitado</h2>
+        <p id="profileEmail" class="muted">No has iniciado sesión.</p>
+        <div class="profile-grid">
+          <a class="ghost-button as-link" id="profileLoginLink" href="/login">Iniciar sesión</a>
+          <a class="ghost-button as-link" id="profileAdminLink" href="/admin">Agregar tema</a>
+          <button class="danger-button" id="profileLogoutButton" type="button">Cerrar sesión</button>
+        </div>
+      </section>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  </body>
+</html>

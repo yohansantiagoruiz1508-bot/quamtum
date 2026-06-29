@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Iniciar sesión | Quantum</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  </head>
+  <body>
+    <main class="login-page">
+      <section class="login-card">
+        <div class="brand centered">
+          <div class="brand-mark vector-mark">↗</div>
+          <div>
+            <strong>Quantum</strong>
+            <span>Cuenta registrada</span>
+          </div>
+        </div>
+        <p class="muted">Inicia sesión o registra una cuenta para agregar temas a la base de conocimiento.</p>
+
+        <form id="loginForm" class="auth-form">
+          <input name="email" type="email" placeholder="Correo" required>
+          <input name="password" type="password" placeholder="Contraseña" required>
+          <button class="send-button wide" type="submit">Iniciar sesión</button>
+        </form>
+
+        <div class="divider">o registra una cuenta</div>
+
+        <form id="registerForm" class="auth-form">
+          <input name="name" placeholder="Nombre" required>
+          <input name="email" type="email" placeholder="Correo" required>
+          <input name="password" type="password" placeholder="Contraseña mínima de 6 caracteres" required>
+          <button class="ghost-button wide" type="submit">Crear cuenta</button>
+        </form>
+
+        <p class="form-status" id="authStatus"></p>
+        <a class="subtle-link" href="/">Volver al chat</a>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/auth.js') }}"></script>
+  </body>
+</html>
